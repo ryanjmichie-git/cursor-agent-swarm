@@ -14,6 +14,8 @@ The page in `main` (header, hero, colophon) is the starting point. The live demo
 three more sections. [docs/DEMO.md](docs/DEMO.md) is the run-of-show with exact prompts.
 To use this with your own team, see [docs/TEAM-WORKFLOW.md](docs/TEAM-WORKFLOW.md).
 
+The team-lessons setup here grew into a reusable kit: [lessons-register](https://github.com/ryanjmichie-git/lessons-register).
+
 ## Requirements
 
 | Tool | Version |
